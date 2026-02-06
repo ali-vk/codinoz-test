@@ -11,6 +11,24 @@ function App() {
   const [orders, setOrders] = useState([]);
   const [showModal, setShowModal] = useState(false);
 
+  function saveOrder() {
+  const payload = {
+    items: orders.map(o => ({
+      productId: o.id,
+      quantity: o.quantity,
+      unitPrice: o.price
+    }))
+  };
+
+  axios.post('http://localhost:3000/orders', payload)
+    .then(res => {
+      alert('Order saved!');
+      setOrders([]);
+      setShowModal(false)
+    })
+    .catch(err => console.error(err));
+}
+
   // const products = Array.from({ length: 30 }, (_, i) => ({
   //   id: i + 1,
   //   name: `Product ${i + 1}`,
@@ -65,6 +83,11 @@ function App() {
     });
   }
 
+  function onSave() {
+    setShowModal(true);
+    console.log(orders);
+  }
+
   return (
     <div className="pos-wrapper">
       <div className="pos-header">KOT</div>
@@ -74,11 +97,11 @@ function App() {
           orders={orders}
           onIncrement={addToCart}
           onDecrement={decrementQty}
-          onSave={() => setShowModal(true)}
+          onSave={onSave}
         />
 
         {showModal && (
-          <OrderModal orders={orders} onClose={() => setShowModal(false)} />
+          <OrderModal orders={orders} onClose={() => setShowModal(false)} onSave={saveOrder} />
         )}
       </div>
     </div>

@@ -1,7 +1,8 @@
 import "./Modal.css";
 
-export default function OrderModal({ orders, onClose }) {
+export default function OrderModal({ orders, onClose, onSave }) {
   const grandTotal = orders.reduce((sum, o) => sum + o.price * o.quantity, 0);
+  
 
   return (
     <div className="modal-backdrop">
@@ -31,7 +32,7 @@ export default function OrderModal({ orders, onClose }) {
 
         <div className="modal-actions">
           <button onClick={onClose}>Cancel</button>
-          <button onClick={onClose}>Confirm</button>
+          <button onClick={onSave}>Confirm</button>
         </div>
       </div>
     </div>

@@ -9,14 +9,13 @@ module.exports = {
         primaryKey: true,
         type: Sequelize.INTEGER
       },
-      productId: {
-        type: Sequelize.INTEGER
+      status: {
+        type: Sequelize.STRING,
+        defaultValue: 'OPEN'
       },
-      quantity: {
-        type: Sequelize.INTEGER
-      },
-      total: {
-        type: Sequelize.FLOAT
+      totalAmount: {
+        type: Sequelize.FLOAT,
+        allowNull: false
       },
       createdAt: {
         allowNull: false,
