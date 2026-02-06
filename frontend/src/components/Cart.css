@@ -1,0 +1,98 @@
+.order-panel {
+  flex: 1;
+  /* border: 2px solid #fff; */
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.order-container {
+  border: 2px solid #fff;
+  padding: 10px;
+  border-radius: 12px;
+  height: 100%;
+
+  display: flex; /* ✅ ADD */
+  flex-direction: column; /* ✅ ADD */
+  overflow: hidden;
+}
+
+/* ORDER HEADER */
+.order-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* ORDER LIST */
+.order-list {
+  flex: 1;
+  overflow-y: auto; /* SCROLL HERE */
+}
+
+/* ORDER ROW */
+.order-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 8px;
+  align-content: center;
+}
+
+/* FOOTER */
+.pos-footer {
+  /* border-top: 2px solid #fff; */
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pos-footer span {
+  margin-bottom: 10px;
+}
+
+.pos-footer button {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 6px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pos-footer button:hover {
+  background: #fff; /* White background on hover */
+  color: #000; /* Text color changes to black for contrast */
+  cursor: pointer;
+}
+
+.qty-control {
+  display: flex;
+  /* align-items: center; */
+  gap: 6px;
+  padding-inline-end: 5px;
+}
+
+.qty-control button {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.qty-control button:hover {
+  background: #fff;
+  color: #000;
+}

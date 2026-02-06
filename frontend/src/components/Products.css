@@ -1,0 +1,24 @@
+.products-panel {
+  flex: 2;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  overflow-y: auto; /* SCROLL HERE */
+  align-content: start;
+  justify-content: start;
+}
+
+/* PRODUCT SQUARE */
+.product-card {
+  height: 90px;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  text-align: center;
+}

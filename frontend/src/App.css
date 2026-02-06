@@ -1,0 +1,26 @@
+.pos-wrapper {
+  width: 90vw;
+  max-width: 1100px;
+  height: 600px; /* FIXED HEIGHT */
+  border: 2px solid #fff; /* SINGLE BORDER */
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.pos-header {
+  text-align: center;
+  padding: 12px;
+  font-size: 18px;
+  /* border-bottom: 2px solid #fff; */
+}
+
+/* BODY */
+.pos-body {
+  flex: 1;
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  overflow: hidden; /* IMPORTANT */
+}

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Compiled output (from tsconfig.json)
+dist/
+
+# Environment secrets (CRITICAL: Do not share these!)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
